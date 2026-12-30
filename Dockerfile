@@ -8,7 +8,7 @@ FROM python:3.15.3-slim-bookworm@sha256:d774b04182cb28e408cc2857045ca7de23fcd4e8
 # can be used in the build stage.
 #
 # renovate: datasource=github-releases depName=twpayne/chezmoi versioning=loose
-ARG CHEZMOI_VERSION="v2.75.0"
+ARG CHEZMOI_VERSION="v2.75.1"
 # renovate: datasource=github-releases depName=nvm-sh/nvm versioning=loose
 ARG NVM_VERSION="v0.42.0"
 # renovate: datasource=github-releases depName=finleyfamily/oi versioning=loose
